@@ -8,6 +8,8 @@ A one-file "coming soon" page for Small Change Games, drawn as the attract scree
 
 Everything is in `index.html`. There is no build step and nothing to install: open the file in a browser, or upload it to any web host.
 
+`preview.jpg` is the picture that chat apps and social sites show when the link is shared. If the page moves to another address, upload `preview.jpg` beside it and change the address in the `og:image` line near the top of `index.html`.
+
 ## Changing it
 
 The settings are at the top of the script inside `index.html`, in the block named `CONFIG`:
